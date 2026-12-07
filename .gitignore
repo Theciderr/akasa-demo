@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+.DS_Store
+
+artifacts/
+.taste-skill/
+/Screenshot *.png
+/Navy blue *.png
+/skillsflow.md
+.env*
+

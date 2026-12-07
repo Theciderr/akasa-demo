@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-type="service">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eeeee7" />
+    <meta name="page-type" content="service" />
+    <meta name="site-kind" content="other" />
+    <meta name="description" content="Explore residential architecture, interiors and 3D visualisation from Studio Akása, including an interactive courtyard house study." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Studio Akása | Architecture & Interiors" />
+    <meta property="og:description" content="Explore a courtyard house from architectural drawing to material model." />
+    <title>Studio Akása | Architecture &amp; Interiors</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/assets/wordmark.webp" as="image" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header">
+      <a class="brand" href="#home" aria-label="Studio Akása home"><img src="/assets/wordmark.webp" width="150" height="58" alt="Studio Akása" /></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#work">Concept studies</a><a href="#studio">The studio</a><a href="#approach">Our approach</a></nav>
+      <a class="header-contact" href="#contact">Start a brief <svg aria-hidden="true"><use href="#arrow" /></svg></a>
+      <button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span></button>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#work">Concept studies</a><a href="#studio">The studio</a><a href="#approach">Our approach</a><a href="#contact">Start a brief</a></nav>
+    </header>
+    <main id="main">
+      <section class="hero" id="home" data-enter aria-labelledby="hero-title"><div class="wrap">
+        <div class="hero-topline"><span>Architecture, interiors &amp; 3D visualisation</span></div>
+        <div class="hero-copy">
+          <h1 id="hero-title">Architecture<br />for the way<br />you live.</h1>
+          <p>Explore your home in drawings and 3D before building.</p>
+          <div class="hero-actions">
+            <a class="brief-action" id="hero-brief" href="#contact">Start a project brief <svg aria-hidden="true"><use href="#arrow" /></svg></a>
+            <a class="study-action" href="#work">Explore the studies</a>
+          </div>
+        </div>
+        <div class="model-wrap" id="model-wrap">
+          <img class="model-fallback" src="/assets/courtyard-drawing.webp" alt="Axonometric drawing of the courtyard house, showing its timber screen, terrace and reflecting pool" fetchpriority="high" />
+          <canvas id="architecture" tabindex="-1" aria-hidden="true" role="img" aria-label="Interactive 3D courtyard residence. Use left and right arrow keys to rotate, or use the view buttons below."></canvas>
+          <div class="model-annotation">
+            <span>The Courtyard Study</span>
+            <button class="model-tour" type="button" hidden disabled>
+              <svg aria-hidden="true"><use href="#tour-play" /></svg><span>Play model tour</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <a class="scroll-link" href="#studio"><span class="scroll-icon" aria-hidden="true">↓</span> About the studio</a>
+          <div class="scene-controls"><span class="drag-hint">Drag to explore</span><div class="view-controls" role="group" aria-label="Model rotation"><button id="rotate-left" disabled aria-label="Rotate model left"><svg aria-hidden="true" class="rotate-icon is-left"><use href="#rotate-arrow" /></svg></button><button id="rotate-right" disabled aria-label="Rotate model right"><svg aria-hidden="true" class="rotate-icon"><use href="#rotate-arrow" /></svg></button></div><div class="material-controls" role="group" aria-label="Model presentation"><button data-material="natural" disabled aria-pressed="true">Material</button><button data-material="clay" disabled aria-pressed="false">Clay</button><button data-material="drawing" disabled aria-pressed="false">Drawing</button></div></div>
+        </div>
+      </div></section>
+      <section class="studio section-pad" id="studio" aria-labelledby="studio-title"><div class="wrap">
+        <div class="studio-grid">
+          <div class="studio-copy">
+            <h2 id="studio-title">How we design<br />a home.</h2>
+            <p class="large-copy">We start with how you live, then design the rooms, light and materials around it.</p>
+            <p>Architecture sets out how rooms connect. Interior design resolves finishes, furniture and lighting. Drawings and 3D views let you review those decisions together.</p>
+            <a class="study-action" href="#approach">See the design process</a>
+          </div>
+          <img class="studio-atrium" src="/assets/courtyard.webp" width="326" height="191" alt="Interior concept with a curved stair and planting under a skylight" loading="lazy" />
+        </div>
+      </div></section>
+      <section class="work section-pad" id="work" aria-labelledby="work-title"><div class="wrap">
+        <div class="section-heading reveal"><h2 id="work-title">Selected<br />concept studies.</h2><p>A courtyard house and two interiors.<br />Explore the drawings and material ideas.</p></div>
+        <div class="filter-bar reveal" role="group" aria-label="Filter concept studies"><button data-filter="all" aria-pressed="true">All studies</button><button data-filter="architecture" aria-pressed="false">Architecture</button><button data-filter="interiors" aria-pressed="false">Interiors</button></div>
+        <div class="project-grid">
+          <button class="project project-wide reveal" data-project="courtyard" data-category="architecture"><span class="project-image"><img src="/assets/exterior.webp" width="643" height="290" alt="Contemporary courtyard house framed by stone and vertical timber fins" loading="lazy" /><span class="project-open"><svg aria-hidden="true"><use href="#arrow" /></svg></span><span class="project-kind">Architecture / Concept</span></span><span class="project-info"><span><strong>The Courtyard Study</strong><small>A home shaped by light and landscape.</small></span><span class="project-number">01</span></span></button>
+          <button class="project reveal" data-project="living" data-category="interiors"><span class="project-image"><img src="/assets/living.webp" width="356" height="196" alt="A living room with a natural palette, soft textures and a blue sculptural chair" loading="lazy" /><span class="project-open"><svg aria-hidden="true"><use href="#arrow" /></svg></span><span class="project-kind">Interiors / Concept</span></span><span class="project-info"><span><strong>The Quiet Living Room</strong><small>Soft textures. A slower pace.</small></span><span class="project-number">02</span></span></button>
+          <button class="project reveal" data-project="dining" data-category="interiors"><span class="project-image"><img src="/assets/dining.webp" width="279" height="196" alt="A dining room with an oval table, pale upholstered chairs and a curved navy niche" loading="lazy" /><span class="project-open"><svg aria-hidden="true"><use href="#arrow" /></svg></span><span class="project-kind">Interiors / Concept</span></span><span class="project-info"><span><strong>A Place to Gather</strong><small>Everyday rituals, considered.</small></span><span class="project-number">03</span></span></button>
+        </div>
+        <p class="study-note">Concept imagery shown to explore the studio’s design direction.</p>
+      </div></section>
+      <section class="approach section-pad" id="approach" aria-labelledby="approach-title"><div class="wrap">
+        <div class="approach-heading reveal">
+          <h2 id="approach-title">From first line<br />to real life.</h2>
+          <p>Explore the drawings, decisions and milestones that take a project from the first conversation to handover.</p>
+        </div>
+        <div class="approach-grid">
+          <div class="process-list reveal" aria-label="Project deliverables">
+            <details name="deliverables" open data-drawing="architectural"><summary><h3>Architecture</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>Site and floor plans set out how rooms connect. Elevations and sections show the building’s proportions, openings and changes in level.</p></div></details>
+            <details name="deliverables" data-drawing="working"><summary><h3>Working drawings</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>Dimensioned plans, door and window schedules, stair sections and wall details carry design decisions into the construction documents.</p></div></details>
+            <details name="deliverables" data-drawing="structural"><summary><h3>Structural coordination</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>Foundation plans, column layouts and beam details show how the design and structural drawings fit together.</p></div></details>
+            <details name="deliverables" data-drawing="interior"><summary><h3>Interior documentation</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>Furniture layouts, reflected ceiling plans and flooring plans establish how rooms work. Elevations and joinery details resolve what you see and touch.</p></div></details>
+            <details name="deliverables" data-drawing="exterior"><summary><h3>3D visualisation</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>Exterior and interior views help you compare materials, understand the light and see how the rooms relate before construction.</p></div></details>
+            <details name="deliverables" data-drawing="timeline"><summary><h3>Planning and handover</h3><span class="detail-icon"></span></summary><div class="detail-body"><p>The sample schedule maps the brief, design, documentation, site coordination and handover. Dates and durations are agreed for each project.</p></div></details>
+          </div>
+          <figure class="drawing-frame reveal">
+            <div class="drawing-preview">
+              <img id="process-image" src="/assets/architecture-sheet.webp" width="650" height="620" alt="Site and floor plans, front elevation and building section" loading="lazy" />
+            </div>
+            <figcaption><span id="drawing-caption" aria-live="polite">Plans, elevation and section</span><a id="drawing-open" href="/assets/architecture-sheet.webp" target="_blank" rel="noopener">Full sheet <span class="visually-hidden">(opens in a new tab)</span><svg aria-hidden="true"><use href="#arrow" /></svg></a></figcaption>
+          </figure>
+        </div>
+      </div></section>
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title"><div class="wrap"><div class="contact-main reveal"><h2 id="contact-title">Have a space<br />in mind?</h2><button class="contact-orbit" id="open-enquiry" aria-label="Start your project brief"><svg aria-hidden="true"><use href="#arrow" /></svg><span>Start a brief</span></button></div><ul class="brief-guide" aria-label="What to include in your brief">
+        <li><strong>The site</strong>Where is the property, and what would you keep?</li>
+        <li><strong>The rooms</strong>Who uses them, and what needs to change?</li>
+        <li><strong>The scope</strong>Include a budget or a target date if you have one.</li>
+      </ul><div class="contact-bottom"><p>Outline your project and download a brief<br />to keep or share with the studio.</p><button class="text-link" id="open-enquiry-text">Create your project brief <svg aria-hidden="true"><use href="#arrow" /></svg></button></div></div></section>
+    </main>
+    <footer class="footer section-pad"><div class="footer-top"><a href="#home" aria-label="Back to top"><img src="/assets/wordmark.webp" width="150" height="58" alt="Studio Akása" /></a><p>Architecture, interiors &amp; 3D visualisation</p><a href="#home" class="back-top">Back to top <span>↑</span></a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Studio Akása.</span><span>Website by <a href="https://github.com/Theciderr"><u>Tanish Yadav</u></a></span><button id="open-privacy">Privacy</button></div></footer>
+    <dialog id="project-dialog" class="project-dialog"><button class="dialog-close" aria-label="Close project">×</button><div id="project-content"></div></dialog>
+    <dialog id="enquiry-dialog" class="enquiry-dialog"><button class="dialog-close" aria-label="Close enquiry">×</button><h2>Let’s begin<br />with your idea.</h2><p>Create a project brief to share with the studio. This demo saves it to your device; it doesn’t send your details.</p><form id="enquiry-form">
+      <div class="brief-field"><label for="brief-name">Your name</label><input id="brief-name" name="name" autocomplete="name" required maxlength="100" /></div>
+      <div class="brief-field"><label for="brief-email">Email address</label><input id="brief-email" name="email" type="email" autocomplete="email" required maxlength="200" /></div>
+      <div class="brief-field"><label for="brief-type">What are you imagining?</label><select id="brief-type" name="type" required><option value="">Choose a project type</option><option>A new home</option><option>Interior design</option><option>Renovation</option><option>3D visualisation</option><option>Something else</option></select></div>
+      <div class="brief-field"><label for="brief-message">A little about your project</label><textarea id="brief-message" name="message" rows="3" required maxlength="3000" placeholder="The place, the possibilities, the things that matter to you…"></textarea></div><button type="submit" class="solid-button">Save my project brief <svg aria-hidden="true"><use href="#arrow" /></svg></button><p id="form-status" role="status"></p></form></dialog>
+    <dialog id="privacy-dialog" class="privacy-dialog"><button class="dialog-close" aria-label="Close privacy information">×</button><h2>Your privacy.</h2><p>This local website demo uses no analytics, tracking cookies or advertising services. Project briefs are created in your browser and downloaded to your device. They are not sent to a server or stored by this website.</p><p>The production site’s privacy policy and contact details must be supplied by Studio Akása before launch.</p></dialog>
+    <svg class="svg-defs" aria-hidden="true"><defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.4" /></symbol>
+      <symbol id="rotate-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5" /></symbol>
+      <symbol id="tour-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="none" stroke="currentColor" stroke-width="1.5" /></symbol>
+      <symbol id="tour-stop" viewBox="0 0 24 24"><path d="M7 7h10v10H7z" fill="none" stroke="currentColor" stroke-width="1.5" /></symbol>
+    </defs></svg>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
